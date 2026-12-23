@@ -22,6 +22,7 @@
 +hulu.com
 +inkwellgames.com
 +istation.com
++itch.io
 +jackbox.tv
 +kids.nationalgeographic.com
 +live.com
